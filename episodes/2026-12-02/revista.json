@@ -1,0 +1,1097 @@
+{
+ "edicao": {
+  "numero": 7,
+  "data": "2026-12-02",
+  "periodo": "25/11 a 02/12/2026",
+  "titulo": "Londres, Natal e Mendoza",
+  "subtitulo": "Três destinos para o fim de ano e o verão, com o que reservar, o que custa e o que confirmar. Mais os bastidores da semana e os avisos antes de embarcar.",
+  "capa": "lon-tower"
+ },
+ "email": {
+  "assuntos": [
+   "Londres, Natal e Mendoza: o que decidir antes",
+   "ETA de Londres, buggy em Natal e voo a Mendoza",
+   "Fim de ano com fonte: três destinos e três avisos"
+  ],
+  "preview": "Museus gratuitos, dunas e vinhedos, com fonte e data em cada fato.",
+  "abertura": "Quem pensa em Londres, Natal ou Mendoza para o fim de ano encontra nesta edição o que decidir antes de comprar, quanto custam alguns ingressos e o que confirmar, com fonte em cada fato.",
+  "podcast": "Marco Polo e Nina conversam sobre o Winter Wonderland, as dunas de Genipabu e a Alta Montanha de Mendoza.",
+  "datas_de": "calendario",
+  "checklist_de": "checklist",
+  "destaques": [
+   {
+    "foto": "lon-museu",
+    "secao": "Londres (Reino Unido)",
+    "titulo": "ETA, museus e fogos",
+    "ancora": "londres",
+    "x": "A autorização de £20, museus de entrada gratuita e o ingresso do Réveillon."
+   },
+   {
+    "foto": "nat-buggy",
+    "secao": "Natal (RN)",
+    "titulo": "O buggy e o bugueiro",
+    "ancora": "natal",
+    "x": "Lei, credenciamento e o que confirmar antes de subir nas dunas."
+   },
+   {
+    "foto": "men-inca",
+    "secao": "Mendoza (Argentina)",
+    "titulo": "Da taça à Alta Montanha",
+    "ancora": "mendoza",
+    "x": "Puente del Inca, Vendimia 2027 e a data do voo para conferir."
+   }
+  ]
+ },
+ "imagens": {
+  "lon-tower": {
+   "commons": "File:Tower bridge London Twilight - November 2006.jpg",
+   "alt": "A Tower Bridge e o rio Tâmisa ao entardecer, em Londres",
+   "legenda": "A Tower Bridge, em Londres, em novembro de 2006 (ilustrativa: foto de outra época).",
+   "file": "lon-tower.jpg",
+   "credito": "Diliff",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tower_bridge_London_Twilight_-_November_2006.jpg"
+  },
+  "lon-museu": {
+   "commons": "File:British Museum Great Court, London, UK - Diliff (cropped).jpg",
+   "alt": "Cobertura de vidro do Great Court do British Museum, em Londres",
+   "legenda": "O Great Court do British Museum, em Londres.",
+   "file": "lon-museu.jpg",
+   "credito": "Diliff",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court,_London,_UK_-_Diliff_(cropped).jpg"
+  },
+  "lon-ww": {
+   "commons": "File:Hyde Park Winter Wonderland 2011 - 37.jpg",
+   "alt": "Roda-gigante e carrossel iluminados do Winter Wonderland, no Hyde Park, ao anoitecer",
+   "legenda": "O Winter Wonderland, no Hyde Park, em 2011 (ilustrativa: edição antiga).",
+   "file": "lon-ww.jpg",
+   "credito": "Garry Knight",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyde_Park_Winter_Wonderland_2011_-_37.jpg"
+  },
+  "nat-careca": {
+   "commons": "File:Morro do Careca-17-05-01 01.jpg",
+   "alt": "Morro do Careca, duna entre a mata, visto da praia de Ponta Negra, em Natal (RN)",
+   "legenda": "O Morro do Careca, visto da praia de Ponta Negra (Natal, RN).",
+   "file": "nat-careca.jpg",
+   "credito": "Rhalah",
+   "licenca": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Morro_do_Careca-17-05-01_01.jpg"
+  },
+  "nat-buggy": {
+   "commons": "File:Passeio de Buggy nas dunas de Genipabu 01.jpg",
+   "alt": "Buggy sobre as dunas de Genipabu, no Rio Grande do Norte",
+   "legenda": "Passeio de buggy nas dunas de Genipabu (RN).",
+   "file": "nat-buggy.jpg",
+   "credito": "Jjunoo",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Passeio_de_Buggy_nas_dunas_de_Genipabu_01.jpg"
+  },
+  "nat-caju": {
+   "commons": "File:Alex Regis Cajueiro de Pirangi Natal RN (40261562644).jpg",
+   "alt": "Passarela de madeira e placa de boas-vindas entre os galhos do cajueiro de Pirangi (RN)",
+   "legenda": "A passarela do cajueiro de Pirangi, no litoral sul potiguar.",
+   "file": "nat-caju.jpg",
+   "credito": "MTur Destinos",
+   "licenca": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Alex_Regis_Cajueiro_de_Pirangi_Natal_RN_(40261562644).jpg"
+  },
+  "men-inca": {
+   "commons": "File:Puente del Inca near Mendoza.jpg",
+   "alt": "Ponte natural de Puente del Inca, na Alta Montanha de Mendoza",
+   "legenda": "O Puente del Inca, na Alta Montanha de Mendoza.",
+   "file": "men-inca.jpg",
+   "credito": "Havardtl",
+   "licenca": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Puente_del_Inca_near_Mendoza.jpg"
+  },
+  "men-horcones": {
+   "commons": "File:Laguna de Horcones.jpg",
+   "alt": "Laguna de Horcones, no Parque Provincial Aconcagua",
+   "legenda": "A Laguna de Horcones, no Parque Provincial Aconcagua.",
+   "file": "men-horcones.jpg",
+   "credito": "Alejandra Cartamil",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Laguna_de_Horcones.jpg"
+  },
+  "men-vinhedos": {
+   "commons": "File:Vineyard in Mendoza, Argentina.jpg",
+   "alt": "Fileiras de vinhedo em Mendoza, com a cordilheira dos Andes ao fundo",
+   "legenda": "Vinhedos em Mendoza, com os Andes ao fundo.",
+   "file": "men-vinhedos.jpg",
+   "credito": "David",
+   "licenca": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vineyard_in_Mendoza,_Argentina.jpg"
+  },
+  "men-aconcagua": {
+   "commons": "File:Aconcagua HorconesTal.jpg",
+   "alt": "O Aconcágua visto do vale do Horcones",
+   "legenda": "O Aconcágua, visto do vale do Horcones.",
+   "file": "men-aconcagua.jpg",
+   "credito": "Bbb",
+   "licenca": "CC BY-SA 1.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aconcagua_HorconesTal.jpg"
+  }
+ },
+ "paginas": [
+  {
+   "id": "capa",
+   "layout": "capa",
+   "chamadas": [
+    {
+     "rotulo": "Londres (Reino Unido)",
+     "x": "Museus de portas abertas, parque de inverno e a autorização que se pede antes."
+    },
+    {
+     "rotulo": "Natal (RN)",
+     "x": "Dunas, Morro do Careca e o buggy com bugueiro credenciado."
+    },
+    {
+     "rotulo": "Mendoza (Argentina)",
+     "x": "Vinhedos, Alta Montanha e a data do voo para conferir."
+    }
+   ]
+  },
+  {
+   "id": "sumario",
+   "layout": "sumario",
+   "secao": "Nesta edição",
+   "titulo": "Três destinos de fim de ano, o calendário e o que conferir",
+   "lead": "Cada seção se lê sozinha, com fonte e data em cada fato."
+  },
+  {
+   "id": "carta",
+   "layout": "texto",
+   "secao": "Carta da edição",
+   "titulo": "Do inverno de Londres ao sol de Natal e às vinícolas de Mendoza",
+   "lead": "Três cenários para o fim de ano e o verão, e uma decisão em cada um.",
+   "foto": "nat-careca",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "A pesquisa da Zarpo, agência online do grupo Bancorbrás, divulgada em 27/11/2026, aponta o Nordeste como a região mais procurada para o verão de 2027; entre os destaques de busca por hotéis e resorts está Natal ([VoeNews, 27/11/2026](https://voenews.com.br/regiao-nordeste-e-o-destino-mais-procurado-pelos-brasileiros-para-o-verao-de-2027-segundo-pesquisa-da-zarpo/)). A reportagem não descreve a metodologia: trate o dado como indicação de interesse.",
+       "capitular": true
+      },
+      {
+       "t": "p",
+       "x": "Esta edição pega três destinos e pergunta o que o leitor ainda precisa decidir. Em Londres, é a autorização de entrada e o que reservar com antecedência. Em Natal, é como contratar o passeio de buggy. Em Mendoza, é a data do voo e o que levar no bolso para a montanha."
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "Como ler",
+       "x": "Cada fato traz fonte e data. Fonte primária é a do órgão ou da empresa; secundária é imprensa, guia ou agregador, e vem identificada. Quando duas fontes divergem, mostramos a divergência. Dica sem fonte leva o rótulo (opinião editorial).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "londres",
+   "layout": "hero",
+   "secao": "Destino 1 · Londres (Reino Unido)",
+   "titulo": "Londres: o que decidir antes de embarcar",
+   "lead": "A cidade tem museus de entrada gratuita e um parque de inverno com ingresso por horário. A pergunta da edição: o que reservar antes, para o dinheiro render no que importa?",
+   "foto": "lon-tower",
+   "sumario": "Londres: o que decidir antes de embarcar",
+   "resumo": "Museus, Winter Wonderland e a autorização de entrada.",
+   "blocos": [
+    {
+     "t": "cartoes",
+     "itens": [
+      {
+       "valor": "£20",
+       "rotulo": "ETA para brasileiros",
+       "nota": "O Brasil consta na lista oficial de nacionalidades que precisam da autorização; vale por 2 anos ([GOV.UK, lista atualizada em 30/11/2026](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list)). Confirme na fonte oficial."
+      },
+      {
+       "valor": "3/1",
+       "rotulo": "Fim do Winter Wonderland",
+       "nota": "Edição 2026/27 de 19/11/2026 a 03/01/2027, todos os dias exceto 25/12, segundo o [site oficial](https://hydeparkwinterwonderland.com/tickets-guide/)."
+      },
+      {
+       "valor": "£8,90",
+       "rotulo": "Teto diário, zonas 1–2",
+       "nota": "No cartão por aproximação, segundo a [TfL, tarifas adultas 2026](https://content.tfl.gov.uk/adult-fares.pdf)."
+      }
+     ]
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "O que cada fonte confirma: a autorização é pedida no aplicativo ou no site oficial do governo britânico, custa £20 e não é reembolsável; todos os viajantes precisam dela, inclusive crianças ([GOV.UK](https://www.gov.uk/eta/apply)). O próprio governo alerta que outros sites podem cobrar mais e imitar o serviço oficial ([GOV.UK](https://www.gov.uk/guidance/electronic-travel-authorisation-eta)).",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "Decisão da edição",
+       "x": "Peça a autorização só pelo canal oficial e antes de comprar passeios com data fechada. Museus e transporte têm regras abertas; o que tem data e ingresso é o parque e os fogos (opinião editorial).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "londres-fazer",
+   "layout": "texto",
+   "secao": "Londres · O que fazer",
+   "titulo": "Museus gratuitos, parque de inverno e a Torre",
+   "lead": "Horários e regras que cada atração publica em seu próprio site.",
+   "foto": "lon-museu",
+   "sumario": "Museus, parque de inverno e a Torre de Londres",
+   "resumo": "Horários e fechamentos de fim de ano.",
+   "blocos": [
+    {
+     "t": "tabela",
+     "cab": [
+      "Atração",
+      "Horário",
+      "Entrada",
+      "Fechamento de fim de ano"
+     ],
+     "linhas": [
+      [
+       "British Museum",
+       "10h às 17h; sextas até 20h30",
+       "Gratuita; reserva de horário gratuita recomendada",
+       "24 a 26/12"
+      ],
+      [
+       "National Gallery",
+       "10h às 18h; sextas até 21h",
+       "Entrada geral gratuita; algumas exposições são pagas",
+       "24, 25 e 26/12 e 1/1"
+      ],
+      [
+       "Tower of London",
+       "No inverno, 9h às 16h30 (domingo e segunda, 10h às 16h30); última entrada 15h; último tour dos Yeoman Warders 14h30",
+       "£38 o adulto (£41,80 com doação opcional); Joias da Coroa incluídas",
+       "24, 25 e 26/12 e 1/1"
+      ]
+     ],
+     "nota": "Fontes: [British Museum](https://www.britishmuseum.org/visit), [National Gallery](https://www.nationalgallery.org.uk/visiting) e [Historic Royal Palaces](https://www.hrp.org.uk/tower-of-london/visit/opening-and-closing-times/) ([preços](https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/)), consultados em 05/12/2026. A visita à Torre pede cerca de 1 hora. Confirme horário e preço antes de ir."
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**British Museum.** Segundo o site, há revista de segurança e não são permitidas malas de rodinhas nem bolsas grandes. Uma exposição paga sobre a Coreia fica em cartaz de 01/10/2026 a 31/01/2027 ([British Museum](https://www.britishmuseum.org/visit)).",
+       "capitular": true
+      },
+      {
+       "t": "p",
+       "x": "**Winter Wonderland.** Segundo o site oficial, o ingresso antecipado custa £1 fora do pico, £5,50 no horário padrão e £8,25 no pico, com taxas incluídas, e as atrações são pagas à parte. O parque fica aberto até as 22h, a partir das 10h na maioria dos dias (11h em algumas datas de dezembro e janeiro), com última entrada às 21h30 ([Winter Wonderland](https://hydeparkwinterwonderland.com/tickets-guide/))."
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "Dica de economia",
+       "x": "O museu e a galeria não cobram a entrada geral, e o parque cobra menos fora do pico: nos três, o preço cai com o planejamento (opinião editorial).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "londres-custos",
+   "layout": "texto",
+   "secao": "Londres · Custos e voos",
+   "titulo": "Transporte com teto e o voo direto",
+   "lead": "Quanto o transporte pode custar por dia e o que se sabe do voo.",
+   "sumario": "Teto diário de transporte e voos diretos",
+   "resumo": "Tarifas da TfL e voos de São Paulo.",
+   "blocos": [
+    {
+     "t": "tabela",
+     "cab": [
+      "Zonas",
+      "Teto diário (cartão por aproximação)"
+     ],
+     "linhas": [
+      [
+       "1–2",
+       "£8,90"
+      ],
+      [
+       "1–3",
+       "£10,50"
+      ],
+      [
+       "1–4",
+       "£12,80"
+      ],
+      [
+       "1–5",
+       "£15,30"
+      ],
+      [
+       "1–6",
+       "£16,30"
+      ],
+      [
+       "Ônibus e bonde",
+       "£5,25, subindo para £5,55 desde 01/11/2026"
+      ]
+     ],
+     "nota": "Fontes: [TfL, tarifas adultas 2026](https://content.tfl.gov.uk/adult-fares.pdf) (o PDF não informa a vigência exata) e [decisão MD3517 da Prefeitura da Grande Londres](https://www.london.gov.uk/md3517-july-2026-fare-changes), anunciada pela [TfL em 03/07/2026](https://tfl-newsroom.prgloo.com/news/londoners-encouraged-to-hop-about-the-capital-this-summer-as-mayors-fare-freeze-for-bus-and-trams-extended-until-1-november-2026). O Hopper permite transferências gratuitas por 1 hora após o primeiro pagamento. O Visitor Oyster tem taxa de £10,50, não reembolsável, além do crédito e da entrega; para o Brasil, a loja da TfL indicava entrega só para viagens a partir de 05/01/2027 ([TfL Visitor Shop](https://visitorshop.tfl.gov.uk/en/london-visitor-oyster-card), consultada em 05/12/2026)."
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Voos.** Segundo o Kayak, há voos diretos de São Paulo (Guarulhos) a Heathrow com a Latam e a British Airways, com duração média de cerca de 11h25 ([Kayak Brasil](https://www.kayak.com.br/voos/Sao-Paulo-SAO/Londres-Heathrow-LHR), agregador, consultado em 05/12/2026). Os preços da página eram de saídas em fevereiro, não de fim de ano, e por isso não os reproduzimos.",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Compare o preço da passagem para as suas datas direto com as companhias. Voos de outras cidades brasileiras não foram encontrados nesta pesquisa.",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "londres-noite",
+   "layout": "texto",
+   "secao": "Londres · Fogos e cuidados",
+   "titulo": "Réveillon no Tâmisa, com ingresso",
+   "lead": "O que a administração da cidade e a polícia dizem sobre a noite de 31 de dezembro.",
+   "foto": "lon-ww",
+   "sumario": "Fogos do Réveillon e cuidados na cidade",
+   "resumo": "Ingresso, regras e golpes comuns.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Fogos.** A queima de 31/12/2026 vai das 20h às 0h30; a entrada nas áreas de visualização é das 20h às 22h30. Os ingressos custam £40 ou £55, mais taxa de £2,66, e quem mora em Londres tem desconto de £20; a última leva foi posta à venda em 20/11 ([Time Out, 16/11/2026](https://www.timeout.com/london/news/new-years-eve-2026-firewords-tickets-guide-111626), fonte secundária). Os ingressos são vendidos só pela Ticketmaster, com no máximo 4 por compra. Sem ingresso não se entra, nem criança; não há reembolso; menores de 16 anos precisam de um adulto ([Prefeitura da Grande Londres, atualizada em 01/12/2026](https://www.london.gov.uk/events/londons-new-years-eve-2026?ac-192414=192411)). A página não menciona área gratuita.",
+       "capitular": true
+      },
+      {
+       "t": "p",
+       "x": "**Cuidados.** A Polícia Metropolitana cita ladrões de celular em motos, bicicletas e patinetes, batedores de carteira em multidões, jogo dos copos, ingressos de teatro de vendedores de rua e falsos policiais. Só os táxis pretos podem ser chamados na rua; minicab deve ser reservado antes. Para confirmar um policial, ligue 101; emergência é 999 ([Metropolitan Police](https://www.met.police.uk/police-forces/metropolitan-police/areas/campaigns/2022/staying-safe-in-london/), página sem data de atualização)."
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Compre ingresso de fogos só no canal oficial e guarde o celular em bolso da frente ou bolsa com zíper.",
+       "tom": "alerta"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "natal",
+   "layout": "hero",
+   "secao": "Destino 2 · Natal (RN)",
+   "titulo": "Natal: como contratar o passeio de buggy",
+   "lead": "As dunas são o cartão-postal, e o passeio é regulamentado. A pergunta da edição: como escolher o bugueiro e o que confirmar antes de subir?",
+   "foto": "nat-buggy",
+   "sumario": "Natal: como contratar o passeio de buggy",
+   "resumo": "Dunas, regras do buggy e o Morro do Careca.",
+   "blocos": [
+    {
+     "t": "cartoes",
+     "itens": [
+      {
+       "valor": "728",
+       "rotulo": "Bugueiros credenciados",
+       "nota": "Registro do Sebrae-RN em 2025 ([diagnóstico do Sebrae-RN](https://datasebrae.com.br/wp-content/uploads/2025/11/30_Diagnostico-IG_RN_Buggy_Natal_RevA.pdf))."
+      },
+      {
+       "valor": "2006",
+       "rotulo": "Lei do buggy-turismo",
+       "nota": "A lei estadual 8.817, de 29/03/2006, prevê o bugueiro credenciado ([Assembleia Legislativa do RN](https://www.al.rn.leg.br/storage/legislacao//arq5062ffa8bebc4.pdf))."
+      },
+      {
+       "valor": "25/28 °C",
+       "rotulo": "Mínima e máxima em dez.",
+       "nota": "Médias de novembro e dezembro, segundo o [Climatempo](https://www.climatempo.com.br/climatologia/334/natal-rn) (fonte secundária, sem data)."
+      }
+     ]
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "A lei divide o litoral em 6 áreas, e o passeio deve partir da área da permissão. Entre os deveres do permissionário estão veículo em bom estado, seguro de assistência médica e não dirigir sob efeito de álcool ([Assembleia Legislativa do RN](https://www.al.rn.leg.br/storage/legislacao//arq5062ffa8bebc4.pdf)). A Portaria 46/2012 da Setur exige vistoria anual de segurança dos veículos com mais de um ano, com laudo de organismo credenciado pelo Inmetro ([texto da portaria no NormasBrasil](https://www.normasbrasil.com.br/norma/portaria-46-2012-rn_244942.html), agregador).",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "Decisão da edição",
+       "x": "Pergunte ao bugueiro se ele é credenciado e peça o valor total antes de subir. O Sebrae-RN registra relatos de condutores sem credenciamento levando turistas a praias mais distantes ([Sebrae-RN, 2025](https://datasebrae.com.br/wp-content/uploads/2025/11/30_Diagnostico-IG_RN_Buggy_Natal_RevA.pdf)).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "natal-passeios",
+   "layout": "texto",
+   "secao": "Natal · Passeios",
+   "titulo": "Dunas, Ponta Negra e um parque na cidade",
+   "lead": "O que as fontes dizem de cada passeio, e onde os números divergem.",
+   "foto": "nat-careca",
+   "sumario": "Genipabu, Morro do Careca e Parque das Dunas",
+   "resumo": "Regras, preços antigos e horários de 2025.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Genipabu.** Uma página de turismo cita buggy compartilhado a R$ 175 por pessoa e buggy fechado a R$ 700 para até 4, em fevereiro de 2023, com balsa à parte, R$ 50 por buggy ([Esse Mundo é Nosso, atualizada em 08/10/2024](https://essemundoenosso.com.br/dunas-de-genipabu-natal)). O Catraca Livre, em 02/01/2026, fala em cerca de R$ 100 por pessoa, em média, para os passeios nas dunas em geral, de buggy ou de dromedário ([Catraca Livre](https://catracalivre.com.br/viagem-livre/natal-roteiro-de-5-dias/)), e o Sebrae-RN usa R$ 600 como valor médio de passeio numa estimativa de faturamento de 2025. Os valores divergem e são antigos: confirme com o bugueiro.",
+       "capitular": true
+      },
+      {
+       "t": "p",
+       "x": "**Morro do Careca.** Subir é proibido; a área é protegida para conter a erosão da duna. Em 21/07/2026, turistas foram flagrados subindo, sem fiscalização no local ([Agora RN, 22/07/2026](https://agorarn.com.br/ultimas/turistas-sao-flagrados-subindo-morro-do-careca-em-ponta-negra/)). A fonte não cita multa."
+      },
+      {
+       "t": "p",
+       "x": "**Parque das Dunas.** O ingresso custava R$ 1 em janeiro de 2026, com isenção para crianças de até 5 anos ([Tribuna do Norte, 15/01/2026](https://tribunadonorte.com.br/?p=887712), fonte secundária). No fim de ano de 2025, o Idema informava fechamento em 25/12 e 01/01 e funcionamento das 8h às 12h em 24 e 31/12 ([Ponta Negra News, 19/12/2025](https://pontanegranews.com.br/2025/12/19/idema-divulga-horarios-de-parques-no-natal-e-ano-novo-confira/), fonte secundária). O horário deste fim de ano não tinha sido divulgado até 05/12: confirme no Idema."
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Peça ao bugueiro o preço total por escrito, com balsa e paradas, e compare o passeio compartilhado com o fechado na hora (opinião editorial).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "natal-chegar",
+   "layout": "texto",
+   "secao": "Natal · Chegar e ficar",
+   "titulo": "Voos novos, aeroporto distante e golfinhos em Pipa",
+   "lead": "O que mudou no acesso e o que mudou nas regras em Pipa.",
+   "foto": "nat-caju",
+   "sumario": "Voos, aeroporto e passeios em Pipa",
+   "resumo": "Azul, São Gonçalo do Amarante e regras dos golfinhos.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Voos.** Em 24/08/2026, durante o evento Nordestur, a Azul Viagens, operadora de turismo da Azul, anunciou voos sazonais Goiânia–Natal e Curitiba–Natal para a alta temporada; as frequências não foram divulgadas no anúncio, e as operações podem virar permanentes se tiverem bom desempenho, segundo o secretário municipal de Turismo ([Celso Amâncio, 25/08/2026](https://www.celsoamancio.com/2026/08/natal-tera-novos-voos-da-azul-com.html) e [NE9, 25/08/2026](https://ne9.com.br/novos-voos-natal-goiania-curitiba-alta-temporada/), fontes secundárias). Depois, o Pontos pra Voar informou o Curitiba–Natal às quintas, de 17/12/2026 a 11/02/2027 ([29/09/2026](https://pontospravoar.com/curitiba-ganha-novos-voos-diretos-para-o-nordeste/), fonte secundária).",
+       "capitular": true
+      },
+      {
+       "t": "p",
+       "x": "**Aeroporto.** Fica em São Gonçalo do Amarante, a cerca de 30 km do centro de Natal. A linha de ônibus R Line liga o aeroporto ao Midway Mall; há pontos de táxi e uma cooperativa 24 horas ([site do aeroporto](https://en.natal-airport.com/como-chegar), sem data). Valores e tempo de percurso não constam."
+      }
+     ],
+     "b": [
+      {
+       "t": "p",
+       "x": "**Pipa.** Por acordo do MPF com a Prefeitura de Tibau do Sul e a associação de operadores, firmado em março de 2026, os passeios de golfinhos contam com as 11 embarcações já licenciadas, sem novas permissões, saem só até 15h15 e têm no máximo 10 minutos de observação por grupo, a pelo menos 100 m dos animais ([MPF, 17/03/2026](https://www.mpf.mp.br/o-mpf/unidades/pr-rn/noticias/mpf-firma-acordo-com-prefeitura-e-operadores-turisticos-para-proteger-golfinhos-da-praia-de-pipa-rn)). Quem quer ver os golfinhos deve sair cedo (opinião editorial)."
+      },
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Confirme frequência e datas dos voos com a companhia e combine o traslado antes de chegar: o aeroporto é distante.",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "natal-dias",
+   "layout": "texto",
+   "bg": "soft",
+   "secao": "Natal · Três dias",
+   "titulo": "Um roteiro de três dias com fonte em cada parada",
+   "lead": "Sugestão da redação, montada com fatos das páginas desta edição. Não é programa oficial.",
+   "sumario": "Três dias em Natal",
+   "resumo": "Genipabu, Ponta Negra e litoral sul.",
+   "blocos": [
+    {
+     "t": "dias",
+     "itens": [
+      {
+       "n": "01",
+       "rotulo": "Genipabu",
+       "titulo": "Dunas com bugueiro credenciado",
+       "x": "Passeio de buggy partindo da área da permissão do bugueiro, conforme a lei estadual ([Assembleia Legislativa do RN](https://www.al.rn.leg.br/storage/legislacao//arq5062ffa8bebc4.pdf)). Combine o preço total antes.",
+       "foto": "nat-buggy"
+      },
+      {
+       "n": "02",
+       "rotulo": "Ponta Negra",
+       "titulo": "Morro do Careca, só de baixo",
+       "x": "O morro é área protegida e subir é proibido ([Agora RN, 22/07/2026](https://agorarn.com.br/ultimas/turistas-sao-flagrados-subindo-morro-do-careca-em-ponta-negra/)). Vale ver de baixo, sem pressa (opinião editorial).",
+       "foto": "nat-careca"
+      },
+      {
+       "n": "03",
+       "rotulo": "Litoral sul",
+       "titulo": "Cajueiro de Pirangi e Pipa",
+       "x": "Parada no cajueiro de Pirangi e pôr do sol em Pipa, no roteiro do [Catraca Livre, 02/01/2026](https://catracalivre.com.br/viagem-livre/natal-roteiro-de-5-dias/). Se quiser ver golfinhos, saia cedo: os passeios vão só até 15h15 ([Itatiaia](https://www.itatiaia.com.br/turismo/passeios-em-pipa-passam-a-ter-limites-para-proteger-golfinhos/)).",
+       "foto": "nat-caju"
+      }
+     ]
+    },
+    {
+     "t": "aviso",
+     "rotulo": "Erro comum",
+     "x": "Decidir o passeio no dia, sem perguntar se o condutor é credenciado e quanto custa o total, num serviço com preços que variam muito entre as fontes (opinião editorial, a partir da divergência de valores desta edição).",
+     "tom": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "mendoza",
+   "layout": "hero",
+   "secao": "Destino 3 · Mendoza (Argentina)",
+   "titulo": "Mendoza: da taça de vinho à montanha",
+   "lead": "A cidade é conhecida pelas vinícolas e fica perto da Alta Montanha. A pergunta da edição: quando e como chegar, e o que levar para os dois lados?",
+   "foto": "men-vinhedos",
+   "sumario": "Mendoza: da taça de vinho à montanha",
+   "resumo": "Vinícolas, Alta Montanha e a data do voo.",
+   "blocos": [
+    {
+     "t": "cartoes",
+     "itens": [
+      {
+       "valor": "193 km",
+       "rotulo": "Até o Puente del Inca",
+       "nota": "Distância da cidade, segundo o [Governo de Mendoza, 05/01/2024](https://www.mendoza.gov.ar/prensa/turismo-low-cost-y-accesible-13-destinos-naturales-para-descubrir-en-mendoza/)."
+      },
+      {
+       "valor": "6/3",
+       "rotulo": "Ato central da Vendimia 2027",
+       "nota": "Segundo o [El Sol, 15/08/2026](https://www.elsol.com.ar/mendoza/confirmaron-el-calendario-de-la-fiesta-nacional-de-la-vendimia-2027-cuando-sera-el-acto-central/) (fonte secundária)."
+      },
+      {
+       "valor": "2.730 m",
+       "rotulo": "Puente del Inca",
+       "nota": "Altitude, segundo o [Governo de Mendoza, 05/01/2024](https://www.mendoza.gov.ar/prensa/turismo-low-cost-y-accesible-13-destinos-naturales-para-descubrir-en-mendoza/)."
+      }
+     ]
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "O voo Rio–Mendoza da GOL é descrito como operação sazonal, sem datas, pelo Diário do Rio em 11/11/2026 ([Diário do Rio](https://diariodorio.com/turismo-e-viagem/2026/11/11/gol-reforca-operacao-no-galeao-com-mais-voos-para-lisboa-e-novas-rotas-internacionais.html)). O Brasilturis, em 12/11/2026, também fala só em operação sazonal ([Brasilturis](https://brasilturis.com.br/2026/11/12/gol-amplia-em-18-a-oferta-de-assentos-no-galeao-no-verao-2026-2027/)). O Turismo News, em 01/12/2026, lista a estreia da rota em 29/12, sem citar a fonte ([Turismo News](https://www.turismonews.tur.br/post/gale%C3%A3o-amplia-voos-internacionais-e-deve-receber-1-78-milh%C3%A3o-de-passageiros-em-dezembro)). Não achamos confirmação da GOL, do aeroporto do Galeão nem da Infraero.",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "Decisão da edição",
+       "x": "Não compre passagem com base em uma data de imprensa: confirme a rota e a data no site da GOL, e só então reserve hospedagem e passeios (opinião editorial).",
+       "tom": "alerta"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "mendoza-montanha",
+   "layout": "texto",
+   "secao": "Mendoza · Alta Montanha",
+   "titulo": "Puente del Inca e o Parque Aconcagua",
+   "lead": "O que o governo da província descreve e as tarifas de 2026/27 publicadas pela imprensa local.",
+   "foto": "men-inca",
+   "sumario": "Puente del Inca e Parque Aconcagua",
+   "resumo": "Circuitos, altitude e tarifas de 2026/27.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "O Puente del Inca é uma ponte natural de origem biomineral sobre o rio Cuevas, a 193 km da cidade e a 2.730 m de altitude. O Parque Provincial Aconcagua tem 65.690 hectares, abriga o pico de 6.962 m e tem três circuitos: Laguna de Horcones, Horcones–Confluencia–Horcones e Las Cuevas–La Cascada. As Casuchas del Rey, abrigos do século XVII, são vistas só de fora ([Governo de Mendoza, 05/01/2024](https://www.mendoza.gov.ar/prensa/turismo-low-cost-y-accesible-13-destinos-naturales-para-descubrir-en-mendoza/)).",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "foto",
+       "id": "men-horcones",
+       "tam": "meia"
+      }
+     ],
+     "prop": "c58"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Item (temporada 2026/27)",
+      "Valor"
+     ],
+     "linhas": [
+      [
+       "Entrada no Monumento Natural Puente del Inca",
+       "ARS 8.000 latino-americanos; ARS 10.000 demais estrangeiros; menores de 12 não pagam"
+      ],
+      [
+       "Trekking longo no Aconcagua, Horcones (pré-venda)",
+       "ARS 130.000 (nacional); USD 450 (estrangeiro)"
+      ],
+      [
+       "Ascenso ao Aconcágua, Horcones (pré-venda)",
+       "ARS 450.000 (nacional); USD 950 (estrangeiro)"
+      ]
+     ],
+     "nota": "Fontes: [El Sol, 22/09/2026](https://www.elsol.com.ar/mendoza/volcanes-cavernas-y-puente-del-inca-los-nuevos-precios-para-ingresar-a-las-areas-naturales-protegidas-en-mendoza/), que cita a Resolução 612 da Direção de Áreas Protegidas, e [El Sol, 16/09/2026](https://www.elsol.com.ar/mendoza/aconcagua-habilito-la-venta-anticipada-de-permisos-precios-y-requisitos/), com preços de pré-venda (fontes secundárias; não achamos as tabelas no site do governo). A categoria latino-americana deve incluir brasileiros (inferência da redação). Os valores em dólar são pagos em pesos, pela cotação do Banco Nación do dia anterior. Na temporada 2025/26, o governo exigia seguro de evacuação no ascenso e no trekking longo ([Governo de Mendoza, 11/07/2025](https://www.mendoza.gov.ar/prensa/ya-esta-habilitada-la-venta-anticipada-de-permisos-para-la-temporada-2025-2026-del-parque-provincial-aconcagua/))."
+    },
+    {
+     "t": "aviso",
+     "rotulo": "O que fazer",
+     "x": "Consulte as tarifas vigentes no site do governo da província antes de ir, e pergunte à agência o que está incluído.",
+     "tom": "dica"
+    }
+   ]
+  },
+  {
+   "id": "mendoza-vinho",
+   "layout": "texto",
+   "secao": "Mendoza · Vinho",
+   "titulo": "Vendimia 2027 e o passeio de ônibus pelas vinícolas",
+   "lead": "O calendário da festa da colheita e uma dica de economia com valores antigos.",
+   "foto": "men-aconcagua",
+   "sumario": "Vendimia 2027 e passeio por vinícolas",
+   "resumo": "Datas da festa e o ônibus de vinícolas.",
+   "blocos": [
+    {
+     "t": "timeline",
+     "itens": [
+      {
+       "data": "27/02/2027 · sábado",
+       "titulo": "Bênção dos Frutos",
+       "x": "Segundo o [El Sol, 15/08/2026](https://www.elsol.com.ar/mendoza/confirmaron-el-calendario-de-la-fiesta-nacional-de-la-vendimia-2027-cuando-sera-el-acto-central/) (fonte secundária)."
+      },
+      {
+       "data": "05/03/2027 · sexta",
+       "titulo": "Vía Blanca das Rainhas",
+       "x": "Mesma fonte."
+      },
+      {
+       "data": "06/03/2027 · sábado",
+       "titulo": "Carrossel e ato central",
+       "x": "No Teatro Griego Frank Romero Day; repetição em 07/03. Mesma fonte."
+      }
+     ]
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Ônibus de vinícolas.** O iProfesional descreveu, em 20/10/2024, o WinePass: ônibus que visita 3 bodegas (Durigutti, Maal e Lamadrid), com 30 minutos em cada uma e uma taça por parada, sem visita guiada, por ARS 30.000 mais taxa de ARS 2.400 ([iProfesional](https://www.iprofesional.com/vinos/415375-como-hacer-tour-de-vinos-barato-mendoza)). Os valores são de 2024 e estão defasados.",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "Dica de economia",
+       "x": "A reportagem lembra que pular a visita guiada, que costuma durar ao menos uma hora, reduz o custo. Pergunte à vinícola o preço de cada formato ([iProfesional, 2024](https://www.iprofesional.com/vinos/415375-como-hacer-tour-de-vinos-barato-mendoza)).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "mendoza-chegar",
+   "layout": "texto",
+   "bg": "soft",
+   "secao": "Mendoza · Chegar e entrar",
+   "titulo": "Voos, documento e seguro",
+   "lead": "O que cada fonte confirma e o que não foi encontrado.",
+   "sumario": "Voos, documento e seguro-saúde",
+   "resumo": "Salta, Mendoza, Mercosul e seguro.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Voo para Salta.** Para quem quer combinar Mendoza com o norte do país, a GOL anunciou voos diretos Rio–Salta a partir de 17/12/2026: Rio–Salta às quintas e domingos, saída às 21h45, chegada à 1h30; Salta–Rio às segundas e sextas, saída às 2h30, chegada às 6h ([Panrotas, 21/05/2026](https://www.panrotas.com.br/aviacao/empresas/2026/05/gol-anuncia-voos-ineditos-entre-rio-de-janeiro-e-salta-na-argentina_228745.html), fonte secundária).",
+       "capitular": true
+      },
+      {
+       "t": "p",
+       "x": "**Temporada anterior.** Na temporada 2025/26, a GOL operou Rio–Mendoza de 03/01/2026 a 12/04, às segundas e aos sábados, segundo o Melhores Destinos ([15/08/2025](https://www.melhoresdestinos.com.br/gol-voos-rio-de-janeiro-mendoza.html)). Essa é a grade do ano passado: não vale para 2026/27."
+      }
+     ],
+     "b": [
+      {
+       "t": "p",
+       "x": "**Documento.** A Migraciones, órgão de imigração argentino, informa que brasileiros podem usar passaporte, Registro de Identidade Civil ou carteira de identidade estadual com validade nacional, entre outros documentos do Mercosul ([Migraciones](https://www.argentina.gob.ar/migraciones/documentos-de-viaje-del-mercosur), página sem data). Cidadãos do Mercosul entram como turistas sem visto por até 90 dias ([governo argentino](https://www.argentina.gob.ar/tema/extranjeros)). Confirme na fonte oficial antes de viajar."
+      },
+      {
+       "t": "p",
+       "x": "**Seguro.** A Chancelaria argentina recomenda, aos argentinos que viajam, seguro completo e documento original com cópias separadas ([Cancillería](https://www.cancilleria.gob.ar/es/recomendaciones-turistas-paises-limitrofes-verano-2026), página sem data); serve como boa prática, não como regra de entrada para brasileiros."
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "bast-aeroportos",
+   "layout": "texto",
+   "secao": "Bastidores · Aeroportos",
+   "titulo": "Galeão e Natal se preparam para o verão",
+   "lead": "Números de movimento e rotas novas, com a ressalva de cada fonte.",
+   "sumario": "Aeroportos do verão",
+   "resumo": "Galeão em dezembro e o aeroporto de Natal.",
+   "blocos": [
+    {
+     "t": "tabela",
+     "cab": [
+      "Data",
+      "Novidade",
+      "Fonte"
+     ],
+     "linhas": [
+      [
+       "17/12",
+       "GOL começa Rio–Salta; Air Transat também inicia operação, sem destino informado",
+       "Turismo News, 01/12/2026"
+      ],
+      [
+       "18/12",
+       "American Airlines começa a voar para Dallas",
+       "Turismo News, 01/12/2026"
+      ],
+      [
+       "29/12",
+       "Sky Airline começa a voar para Lima; GOL para Mendoza (sem confirmação de outra fonte)",
+       "Turismo News, 01/12/2026"
+      ]
+     ],
+     "nota": "O [Turismo News](https://www.turismonews.tur.br/post/gale%C3%A3o-amplia-voos-internacionais-e-deve-receber-1-78-milh%C3%A3o-de-passageiros-em-dezembro) é um site de notícias e não cita a fonte de seus dados: confirme com as companhias. A mesma matéria prevê cerca de 1,78 milhão de passageiros em dezembro, 10% a mais que em novembro, e pico de cerca de 64,5 mil em 26/12; não achamos esses números em outra fonte. O Melhores Destinos (29/10/2026) dá a volta da American só como fim de dezembro ([Melhores Destinos](https://www.melhoresdestinos.com.br/voos-rio-ny-dallas-miami-american.html))."
+    },
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**Natal.** Em 08/07/2026, o Agora RN publicou, com base em dados da operadora, que o aeroporto previa 3.306 operações em julho e agosto, incluindo 176 voos extras, 21% a mais que em 2025 ([Agora RN](https://agorarn.com.br/natal/aeroporto-de-natal-ganha-reforco-na-malha-aerea-com-176-voos-extras-nas-ferias/)). O dado é do inverno, não do verão, e serve de indicação de tendência.",
+       "capitular": true
+      }
+     ],
+     "b": [
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Chegue ao aeroporto com folga em datas de pico e acompanhe o status do voo no aplicativo da companhia (opinião editorial).",
+       "tom": "dica"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "bast-passaporte",
+   "layout": "texto",
+   "bg": "soft",
+   "secao": "Bastidores · Passaporte",
+   "titulo": "O passaporte brasileiro nos rankings",
+   "lead": "Cada índice conta de um jeito, e a posição muda.",
+   "sumario": "O passaporte brasileiro nos rankings",
+   "resumo": "Passport Index, Henley e Vizamigo.",
+   "blocos": [
+    {
+     "t": "cartoes",
+     "itens": [
+      {
+       "valor": "163",
+       "rotulo": "Passport Index (pontos)",
+       "nota": "Pontos de mobilidade; o [Alta Renda Blog, 01/12/2026](https://altarendablog.com.br/2026/12/01/o-passaporte-brasileiro-entrou-no-top-12-do-mundo-e-o-japao-a-italia-e-o-reino-unido-estao-sem-visto/) fala em 12º lugar, e o O Povo (24/07/2026), em 11º: as fontes divergem."
+      },
+      {
+       "valor": "15º",
+       "rotulo": "Henley Passport Index",
+       "nota": "170 destinos sem visto prévio, segundo os dados do próprio índice para 2026 ([Henley](https://www.henleyglobal.com/passport-index/ranking)); o Alta Renda Blog citou 16º e 169, números da edição anterior."
+      },
+      {
+       "valor": "12º",
+       "rotulo": "Vizamigo (nov. 2026)",
+       "nota": "139 destinos sem visto prévio, empatado com Mônaco, segundo a mesma matéria."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cada índice usa seu método de contagem, por isso a posição muda de um para outro. O Vizamigo vem do Alta Renda Blog (fonte secundária); confirme os rankings nos sites dos próprios índices."
+    }
+   ]
+  },
+  {
+   "id": "antes-eta",
+   "layout": "texto",
+   "secao": "Antes de embarcar · Reino Unido e Europa",
+   "titulo": "ETA em vigor e ETIAS ainda não",
+   "lead": "Duas autorizações eletrônicas, duas situações diferentes.",
+   "sumario": "ETA do Reino Unido e ETIAS",
+   "resumo": "O que já vale e o que ainda não vale.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**ETA do Reino Unido.** O Brasil consta na lista oficial de nacionalidades que precisam da autorização, página atualizada em 30/11/2026 ([GOV.UK](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list)). Custa £20, vale por 2 anos ou até o passaporte vencer, com estadias de até 6 meses; a resposta costuma sair em 1 dia e pode levar até 3 dias úteis, e só se viaja com o e-mail de confirmação ([GOV.UK](https://www.gov.uk/guidance/electronic-travel-authorisation-eta)).",
+       "capitular": true
+      },
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Peça pelo aplicativo ou site oficial do governo britânico e deixe alguns dias de folga. Confirme na fonte oficial antes de viajar.",
+       "tom": "alerta"
+      }
+     ],
+     "b": [
+      {
+       "t": "p",
+       "x": "**ETIAS (União Europeia).** O site oficial do ETIAS, consultado em 25/11/2026, dizia que o sistema não está em operação, que nenhum pedido é recebido e que a data de início será anunciada meses antes, com taxa de €20 ([travel-europe.europa.eu](https://travel-europe.europa.eu/en/etias)). A Comissão Europeia diz o mesmo em página de 06/10/2025 ([Comissão Europeia](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en)). Não há data oficial de início."
+      },
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Não pague a quem oferecer o ETIAS agora: ainda não há como pedir. Acompanhe o site oficial da União Europeia.",
+       "tom": "alerta"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "antes-visto",
+   "layout": "texto",
+   "bg": "soft",
+   "secao": "Antes de embarcar · Ásia",
+   "titulo": "China e Japão: isenções com prazo e condições",
+   "lead": "Uma prorrogação anunciada nesta semana e uma isenção que exige passaporte com chip.",
+   "sumario": "Isenção de visto na China e no Japão",
+   "resumo": "Prazos, estadia e requisitos.",
+   "blocos": [
+    {
+     "t": "colunas",
+     "a": [
+      {
+       "t": "p",
+       "x": "**China.** O Ministério das Relações Exteriores da China anunciou em 01/12/2026 a prorrogação da isenção unilateral de visto para 49 países até as 24h de 31/12/2028, com estadia de até 30 dias e passaporte comum, para negócios, turismo, visita a parentes e amigos, intercâmbio e trânsito ([MRE da China, aviso consular de 01/12/2026](https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html); [entrevista coletiva](https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261201_12070867.html)). A lista de países vem em anexo que não abrimos; a imprensa chinesa a reproduz com o Brasil ([Guangming, 01/12/2026](https://m.gmw.cn/2026-12/01/content_1304591135.htm), fonte secundária).",
+       "capitular": true
+      },
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Confirme prazo e condições na embaixada ou no consulado chinês antes de viajar.",
+       "tom": "alerta"
+      }
+     ],
+     "b": [
+      {
+       "t": "p",
+       "x": "**Japão.** Segundo a Panrotas, em 31/07/2026, a isenção de visto para brasileiros vale de 30/09/2026 a 29/09/2029, por até 90 dias consecutivos, com passaporte comum com chip eletrônico; passaportes sem chip continuam exigindo visto, e não se pode exercer atividade remunerada ([Panrotas](https://www.panrotas.com.br/mercado/destinos/2026/07/brasil-e-japao-prorrogam-isencao-de-vistos-para-turistas-ate-2029_230682.html), fonte secundária). A JETRO, agência do governo japonês, registra a troca de notas de 24/07, publicada no Diário Oficial da União em 29/07/2026 ([JETRO, 06/08/2026](https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html))."
+      },
+      {
+       "t": "aviso",
+       "rotulo": "O que fazer",
+       "x": "Confira se o seu passaporte tem chip e confirme as regras na embaixada do Japão antes de viajar.",
+       "tom": "alerta"
+      }
+     ],
+     "prop": "c58"
+    }
+   ]
+  },
+  {
+   "id": "calendario",
+   "layout": "texto",
+   "secao": "Bastidores · Datas",
+   "titulo": "O calendário do fim de ano",
+   "lead": "As datas desta edição em ordem.",
+   "foto": "lon-museu",
+   "sumario": "O calendário da temporada",
+   "resumo": "Voos, fechamentos e festas.",
+   "blocos": [
+    {
+     "t": "timeline",
+     "itens": [
+      {
+       "data": "17/12 · quinta",
+       "titulo": "GOL começa Rio–Salta e Azul Viagens, Curitiba–Natal",
+       "x": "Segundo a [Panrotas, 21/05/2026](https://www.panrotas.com.br/aviacao/empresas/2026/05/gol-anuncia-voos-ineditos-entre-rio-de-janeiro-e-salta-na-argentina_228745.html) e o [Pontos pra Voar, 29/09/2026](https://pontospravoar.com/curitiba-ganha-novos-voos-diretos-para-o-nordeste/), fontes secundárias."
+      },
+      {
+       "data": "18/12 · sexta",
+       "titulo": "American Airlines começa a voar Rio–Dallas",
+       "x": "Segundo o [Turismo News, 01/12/2026](https://www.turismonews.tur.br/post/gale%C3%A3o-amplia-voos-internacionais-e-deve-receber-1-78-milh%C3%A3o-de-passageiros-em-dezembro); outros sites falam só em fim de dezembro. Confirme com a companhia."
+      },
+      {
+       "data": "24 a 26/12",
+       "titulo": "British Museum, National Gallery e Torre de Londres fechados",
+       "x": "A galeria e a Torre também fecham em 1/1, segundo os sites ([British Museum](https://www.britishmuseum.org/visit); [National Gallery](https://www.nationalgallery.org.uk/visiting); [Historic Royal Palaces](https://www.hrp.org.uk/tower-of-london/visit/opening-and-closing-times/))."
+      },
+      {
+       "data": "29/12 · terça",
+       "titulo": "Sky Airline e, segundo uma fonte, GOL, no Galeão",
+       "x": "Lima (Sky) e Mendoza (GOL, sem outra confirmação), segundo o [Turismo News](https://www.turismonews.tur.br/post/gale%C3%A3o-amplia-voos-internacionais-e-deve-receber-1-78-milh%C3%A3o-de-passageiros-em-dezembro)."
+      },
+      {
+       "data": "31/12 · quinta",
+       "titulo": "Fogos do Réveillon em Londres",
+       "x": "Só com ingresso, segundo a [Prefeitura da Grande Londres](https://www.london.gov.uk/events/londons-new-years-eve-2026?ac-192414=192411)."
+      },
+      {
+       "data": "03/01/2027 · domingo",
+       "titulo": "Último dia do Winter Wonderland",
+       "x": "Segundo a [Time Out London, 16/11/2026](https://www.timeout.com/london/news/hyde-park-winter-wonderland-return-2026-date-ticket-prices-111226)."
+      },
+      {
+       "data": "06/03/2027 · sábado",
+       "titulo": "Ato central da Vendimia, em Mendoza",
+       "x": "Segundo o [El Sol, 15/08/2026](https://www.elsol.com.ar/mendoza/confirmaron-el-calendario-de-la-fiesta-nacional-de-la-vendimia-2027-cuando-sera-el-acto-central/)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "checklist",
+   "layout": "texto",
+   "bg": "soft",
+   "secao": "Checklist da semana",
+   "titulo": "O que fazer nesta semana",
+   "lead": "Cada item nasce de uma página desta edição.",
+   "sumario": "Checklist da semana",
+   "resumo": "Os passos desta edição, em lista.",
+   "foto": "men-horcones",
+   "blocos": [
+    {
+     "t": "checklist",
+     "itens": [
+      "Londres: peça o ETA só no aplicativo ou site oficial do governo britânico e confira os fechamentos de museus e da Torre de 24 a 26/12 e em 1/1.",
+      "Londres: se quiser ver os fogos de 31/12, compre ingresso só pelo canal oficial.",
+      "Natal: pergunte ao bugueiro se ele é credenciado e combine o preço total antes de subir.",
+      "Natal: lembre que subir o Morro do Careca é proibido e que os passeios de golfinhos em Pipa vão só até 15h15.",
+      "Mendoza: confirme a rota e a data do voo no site da GOL antes de comprar e confira as tarifas dos parques na chegada.",
+      "China: a isenção de visto foi prorrogada até 31/12/2028; confirme as condições na embaixada antes de viajar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "layout": "navy",
+   "secao": "No podcast",
+   "titulo": "O episódio desta semana",
+   "marco": true,
+   "lead": "Marco Polo e Nina passeiam por Londres, Natal e Mendoza e passam pelos bastidores e pelos avisos da semana.",
+   "blocos": [
+    {
+     "t": "h3",
+     "x": "No episódio"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Destinos:** o Winter Wonderland de Londres, as dunas de Natal e as vinícolas de Mendoza.",
+      "**Bastidores:** o Galeão em dezembro, os voos novos de Natal e o passaporte nos rankings.",
+      "**Antes de embarcar:** o ETA do Reino Unido, a isenção de visto na China e o ingresso dos fogos de Londres."
+     ]
+    },
+    {
+     "t": "cta",
+     "rotulo": "Ouvir o episódio",
+     "url": "https://podcast.khartos.com/ep/ep-2026-12-02/",
+     "utm": "cta-episodio"
+    },
+    {
+     "t": "cta",
+     "rotulo": "Ver todos os episódios",
+     "url": "https://podcast.khartos.com/",
+     "utm": "todos-episodios",
+     "secundario": true
+    }
+   ]
+  },
+  {
+   "id": "creditos",
+   "layout": "creditos",
+   "parte": "fotos",
+   "secao": "Créditos",
+   "titulo": "Fotos",
+   "blocos": [
+    {
+     "t": "p",
+     "x": "Fotos do Wikimedia Commons, com licenças CC0, domínio público, CC BY ou CC BY-SA. O autor e a licença de cada imagem aparecem sob ela e nesta página."
+    }
+   ]
+  },
+  {
+   "id": "fontes",
+   "layout": "creditos",
+   "parte": "fontes",
+   "secao": "Fontes",
+   "titulo": "Todas as fontes citadas",
+   "blocos": [
+    {
+     "t": "p",
+     "x": "Fonte primária é a do órgão ou da empresa; secundária é imprensa, guia ou agregador. Rota da Semana é o podcast do Khartos. Apresentadores virtuais, com vozes geradas por IA. Fontes e links nas notas do episódio."
+    }
+   ]
+  }
+ ],
+ "rodape": [
+  "Regras de entrada, vistos e saúde mudam. Confirme sempre na fonte oficial antes de viajar. Este conteúdo não é aconselhamento jurídico nem médico.",
+  "Rota da Semana é o podcast do Khartos. Apresentadores virtuais, com vozes geradas por IA. Fontes e links nas notas do episódio.",
+  "Fotos do Wikimedia Commons, com autor e licença sob cada imagem."
+ ]
+}
