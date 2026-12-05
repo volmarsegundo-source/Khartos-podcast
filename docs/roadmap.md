@@ -4,6 +4,17 @@ Registro vivo do que está planejado e do que está pendente. Ao concluir um ite
 
 ## Pendência para a próxima execução da tarefa agendada
 
+### Pedido para a edição de 09/12/2026: Foz do Iguaçu
+
+Pedido de um ouvinte e usuário do Khartos. Incluir **Foz do Iguaçu (PR)** como um dos destinos do Bloco 1 do podcast e como destino da revista Guias de Destinos. As trocas exatas:
+1. **Podcast:** Foz do Iguaçu entra entre os 3 ou 4 destinos do Bloco 1 (o formato do episódio não muda). Na fala, Marco Polo pode dizer que "um ouvinte do Khartos pediu este destino", sem citar nome.
+2. **Revista:** Foz do Iguaçu vira um dos destinos da edição, com 3 a 6 páginas, pelas regras do `docs/revista.md`.
+3. **Conteúdo a pesquisar, sempre com fonte e data e de preferência primária:** Cataratas do lado brasileiro (Parque Nacional do Iguaçu, ICMBio e concessionária), horário e ingresso atuais; o lado argentino (Parque Nacional Iguazú), com valores e horário; Itaipu; o que fazer e quantos dias ficar; melhor época; chegada (aeroporto e voos); e uma dica de economia com fato verificado.
+4. **Regras de entrada:** se o roteiro falar da travessia para a Argentina ou o Paraguai, citar a regra de documento com fonte oficial e data, com "confirme na fonte oficial antes de viajar".
+5. **Não inventar** preço, horário ou link: o que a pesquisa não achar fica como "não encontrado".
+
+Os outros destinos da semana ficam a critério da tarefa.
+
 Nenhuma pendência de correção. A correção do episódio de 04/11/2026 (valor do ingresso de Noronha e Baía do Sueste) foi publicada em 18/11/2026: áudio regerado com o marcador `refazer`, notas e newsletter ajustadas, e links de fonte acrescentados (página de dúvidas e atrativos do parque).
 
 ### Observações da checagem de 04/11 (informativas)
