@@ -6,10 +6,10 @@ Registro vivo do que está planejado e do que está pendente. Ao concluir um ite
 
 ### Pedido para a edição de 09/12/2026: Foz do Iguaçu
 
-Pedido de um ouvinte e usuário do Khartos. Incluir **Foz do Iguaçu (PR)** como um dos destinos do Bloco 1 do podcast e como destino da revista Guias de Destinos. As trocas exatas:
-1. **Podcast:** Foz do Iguaçu entra entre os 3 ou 4 destinos do Bloco 1 (o formato do episódio não muda). Na fala, Marco Polo pode dizer que "um ouvinte do Khartos pediu este destino", sem citar nome.
+Pedido do Igor, ouvinte e usuário do Khartos (pode citar só o primeiro nome). Ele pensa em viajar em **janeiro de 2027**: o destino deve ser tratado para essa época. Incluir **Foz do Iguaçu (PR)** como um dos destinos do Bloco 1 do podcast e como destino da revista Guias de Destinos. As trocas exatas:
+1. **Podcast:** Foz do Iguaçu entra entre os 3 ou 4 destinos do Bloco 1 (o formato do episódio não muda). Na fala, Marco Polo pode dizer que "o Igor, ouvinte do Khartos, pediu este destino" (só o primeiro nome).
 2. **Revista:** Foz do Iguaçu vira um dos destinos da edição, com 3 a 6 páginas, pelas regras do `docs/revista.md`.
-3. **Conteúdo a pesquisar, sempre com fonte e data e de preferência primária:** Cataratas do lado brasileiro (Parque Nacional do Iguaçu, ICMBio e concessionária), horário e ingresso atuais; o lado argentino (Parque Nacional Iguazú), com valores e horário; Itaipu; o que fazer e quantos dias ficar; melhor época; chegada (aeroporto e voos); e uma dica de economia com fato verificado.
+3. **Conteúdo a pesquisar, sempre com fonte e data e de preferência primária:** Cataratas do lado brasileiro (Parque Nacional do Iguaçu, ICMBio e concessionária), horário e ingresso atuais; o lado argentino (Parque Nacional Iguazú), com valores e horário; Itaipu; o que fazer e quantos dias ficar; melhor época; chegada (aeroporto e voos); e uma dica de economia com fato verificado. **Foco em janeiro:** clima e chuva no mês, movimento de alta temporada e feriados, efeito na vazão e no passeio das Cataratas, horário e ingresso vigentes em janeiro de 2027, e o que reservar com antecedência, tudo com fonte e data.
 4. **Regras de entrada:** se o roteiro falar da travessia para a Argentina ou o Paraguai, citar a regra de documento com fonte oficial e data, com "confirme na fonte oficial antes de viajar".
 5. **Não inventar** preço, horário ou link: o que a pesquisa não achar fica como "não encontrado".
 
