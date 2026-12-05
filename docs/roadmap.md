@@ -13,6 +13,11 @@ Pedido do Igor, ouvinte e usuário do Khartos (pode citar só o primeiro nome). 
 4. **Regras de entrada:** se o roteiro falar da travessia para a Argentina ou o Paraguai, citar a regra de documento com fonte oficial e data, com "confirme na fonte oficial antes de viajar".
 5. **Não inventar** preço, horário ou link: o que a pesquisa não achar fica como "não encontrado".
 
+6. **Além das Cataratas (Tríplice Fronteira):** incluir passeios além do parque: o lado argentino (Puerto Iguazú e o Parque Nacional Iguazú), Itaipu e a ida ao Paraguai (Ciudad del Este) para compras. Para cada um: como chegar, quanto tempo reservar e uma dica prática, com fonte e data.
+7. **Compras no Paraguai, só com ângulo processual** (mesma lógica da Black Friday): explicar a regra de bagagem e a cota de compras, o que declarar e como a Receita Federal trata o excedente, com fonte oficial e data e com "confirme na fonte oficial antes de viajar". **Sem indicar loja, marca ou plataforma, sem curadoria de ofertas e sem prometer economia.** Esse item entra no Bloco 3 (Antes de embarcar) e termina em "o que fazer" (guardar notas fiscais, declarar, conferir a cota vigente).
+8. **Travessia de fronteira:** documento exigido para entrar na Argentina e no Paraguai, com fonte oficial e data; se a pesquisa não achar a regra atual, dizer "não encontrado" e mandar confirmar.
+9. **Cuidados:** golpes e produtos falsificados em compras de fronteira, só quando houver fonte. Sem aconselhamento jurídico.
+
 Os outros destinos da semana ficam a critério da tarefa.
 
 Nenhuma pendência de correção. A correção do episódio de 04/11/2026 (valor do ingresso de Noronha e Baía do Sueste) foi publicada em 18/11/2026: áudio regerado com o marcador `refazer`, notas e newsletter ajustadas, e links de fonte acrescentados (página de dúvidas e atrativos do parque).
