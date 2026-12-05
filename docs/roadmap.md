@@ -30,6 +30,7 @@ Não são erros do episódio de 04/11:
 - **Prompt da rotina:** o texto novo foi entregue ao PO para colar na tela de edição da rotina; enquanto isso, o `CLAUDE.md` prevalece em caso de divergência.
 - **Texto público do feed:** `scripts/build_feed.py` ainda diz "Toda quinta"; a tarefa roda às quartas e a publicação é manual. Decidir o texto.
 - **Peso das fotos no git:** a edição de 04/11 tem cerca de 11,5 MB de fotos versionadas. As próximas podem ser baixadas só no CI (`commons` no `revista.json`).
+- **Títulos de foto vindos da tarefa agendada:** sem acesso ao Commons, a tarefa escolhe títulos que falham com frequência. Em 25/11 foram 4 de 14 e em 02/12, 4 de 10: banner estreito (2100×300), foto vertical, menos de 1500 px e multidão em primeiro plano. Na revisão, rode `fetch_revista_photos.py`, confira largura, orientação e conteúdo de cada foto e troque antes do push. Vale pedir à rotina que prefira arquivos com dimensões conhecidas (por exemplo, da categoria do lugar no Commons).
 - **Fotos mais consistentes:** avaliar a API do Unsplash (exige chave criada pelo PO) como segunda fonte, além do Wikimedia Commons.
 
 ## Concluído
